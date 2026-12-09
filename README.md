@@ -37,8 +37,8 @@ reliably inferred from the presence or absence of webhook events.
 
 ## Local development
 
-The repository uses Node 26.15.0 and the npm 11.21.3 it bundles, matching the
-other Atrinik web projects:
+The repository uses Node 26.15.0, matching the other Atrinik web projects, and
+the npm 11.21.3 it bundles:
 
 ```sh
 npm ci
