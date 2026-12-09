@@ -37,7 +37,7 @@ reliably inferred from the presence or absence of webhook events.
 
 ## Local development
 
-The repository uses Node 26.14.0 and npm 11.16.0, matching the other Atrinik
+The repository uses Node 26.15.0 and npm 11.16.0, matching the other Atrinik
 web projects. Node 26 bundles a newer npm and no longer includes Corepack, which
 this repository does not use, so install the pinned npm explicitly, as CI does:
 
