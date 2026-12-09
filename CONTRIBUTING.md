@@ -6,12 +6,10 @@ workflow rerun, cancellation, release, deployment, or package mutation path.
 
 ## Before opening a pull request
 
-Use Node 26.15.0 and npm 11.16.0 from `.nvmrc` and `package.json`. Node 26
-bundles a newer npm and no longer includes Corepack, which this repository does
-not use, so install the pinned npm explicitly, as CI does:
+Use Node 26.15.0 from `.nvmrc` and the npm 11.21.3 it bundles, as `package.json`
+records:
 
 ```sh
-npm install --global --ignore-scripts npm@11.16.0
 npm ci
 npm run check
 npm run build
