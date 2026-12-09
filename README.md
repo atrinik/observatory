@@ -42,7 +42,7 @@ web projects. Node 26 bundles a newer npm and no longer includes Corepack, which
 this repository does not use, so install the pinned npm explicitly, as CI does:
 
 ```sh
-npm install --global npm@11.16.0
+npm install --global --ignore-scripts npm@11.16.0
 npm ci
 npm run db:migrate:local
 npm run check
