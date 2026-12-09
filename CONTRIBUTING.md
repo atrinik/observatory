@@ -6,7 +6,8 @@ workflow rerun, cancellation, release, deployment, or package mutation path.
 
 ## Before opening a pull request
 
-Use Node 24.18.1 and npm 11.16.0 from `.nvmrc` and `package.json`:
+Use Node 26.15.0 from `.nvmrc` and the npm 11.21.3 it bundles, as `package.json`
+records:
 
 ```sh
 npm ci
