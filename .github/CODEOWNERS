@@ -1,4 +1,6 @@
-# Changes under .github/ (workflows, actions, policy scripts, Dependabot
-# configuration and this file) need the owner's approval: an organization
-# ruleset requires code-owner review (owner decision, 2026-12-03).
-/.github/ @zoeyrose
+# Every merge to main deploys production with no environment reviewer
+# (owner decision, 2026-12-10), and the release build runs repository code
+# with the production Cloudflare tokens, so every change needs the owner's
+# approval: an organization ruleset requires code-owner review. Before this,
+# only .github/ was owned (owner decision, 2026-12-03).
+* @zoeyrose

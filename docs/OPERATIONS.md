@@ -99,12 +99,12 @@ operator-specific data.
 
 ## D1 migrations
 
-Back up or export the intended database according to the account's retention
-policy before a stateful migration. Apply the migration in preview first and
-run the validation and smoke checks there. A merge to `main` enters the
-protected `production` environment, where the release workflow applies the
-exact reviewed pending migrations to the production D1 binding before it
-publishes Pages or the probe Worker. The workflow records the revision and
+Before merging a stateful migration, back up or export the intended database
+according to the account's retention policy, apply the migration in preview,
+and run the validation and smoke checks there. A merge to `main` enters the
+protected `production` environment at once, with no approval step: the release
+workflow applies the exact reviewed pending migrations to the production D1
+binding before it publishes Pages or the probe Worker. The workflow records the revision and
 migration list in its job summary. Never use `DROP`, `DELETE`, or an in-place
 schema rewrite as an implicit deploy step.
 

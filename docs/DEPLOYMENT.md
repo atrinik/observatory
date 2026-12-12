@@ -152,11 +152,12 @@ permissions read-only.
 ## Protected production environment
 
 Create a GitHub Actions environment named `production` and restrict its
-deployment branch to `main`. It has no required reviewer: every merge to `main`
-runs the release workflow straight away, so the reviewed pull request is the
-approval. A required reviewer left runs waiting until they expired, and
-production then drifted to the Pages Git build without migrations or the probe
-Worker. Configure only these environment-scoped values:
+deployment branch to `main`. Do not add a required reviewer or wait timer: the
+merge to `main` is the release approval, and the release workflow runs
+immediately, so production ends at the newest `main` revision. The release
+build runs repository code with the production tokens, so `.github/CODEOWNERS`
+assigns every path to the owner and each change needs the owner's code-owner
+review before it can merge. Configure only these environment-scoped values:
 
 - variable `CLOUDFLARE_ACCOUNT_ID`;
 - variable `OBSERVATORY_PRODUCTION_URL`, containing the HTTPS origin only;
