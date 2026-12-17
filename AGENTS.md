@@ -4,8 +4,8 @@
 
 This repository owns the read-only Observatory dashboard, its Pages Functions,
 D1 migrations, scheduled probe Worker, tests, and operator documentation. The
-Atrinik wrapper owns checkout and profile registration in `atrinik/atrinik`;
-change that repository only through a separately scoped wrapper delivery.
+component manifest it projects (`components.json`) lives in `atrinik/mcp`;
+change it there through a separately scoped delivery.
 
 ## Guardrails
 
