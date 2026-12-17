@@ -7,8 +7,8 @@ the current state.
 
 ## Coordinates
 
-`component_coordinates` is the normalized projection of the Atrinik wrapper
-manifest. A coordinate is `(repository, component, stack)`, with a stable ID
+`component_coordinates` is the normalized projection of the Atrinik component
+manifest (`components.json` in `atrinik/mcp`). A coordinate is `(repository, component, stack)`, with a stable ID
 such as `default:server` or `classic:content`. Shared physical repositories can
 therefore appear in both views without pretending that the stacks are the same.
 

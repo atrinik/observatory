@@ -5,7 +5,8 @@ styles, TypeScript normalizer, SQL migrations, and deployment documentation in
 this repository are original work for the Observatory issue.
 
 The component coordinates are a deliberate, normalized projection of the
-Atrinik workspace manifest in `atrinik/atrinik/components.json`; the manifest is
+Atrinik component manifest, `components.json` in `atrinik/mcp` (formerly in the
+retired `atrinik/atrinik` workspace); the manifest is
 the authority for repository ownership and stack relationships. GitHub links,
 workflow names, release tags, asset URLs, and probe URLs are runtime evidence or
 operator configuration, not copied source material.

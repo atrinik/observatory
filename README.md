@@ -29,7 +29,8 @@ the authority for logs and large artifacts.
   `unknown` for rendezvous. Only validated aggregate fields enter D1; the
   browser never receives the token or a room/server identifier.
 
-The component and stack map follows the wrapper's `components.json` and
+The component and stack map follows the `components.json` manifest in
+[`atrinik/mcp`](https://github.com/atrinik/mcp/blob/main/components.json) and
 deliberately keeps shared repositories visible in both the replacement and
 Classic views where they participate in both stacks. Deployment applicability is
 an explicit Observatory property of each coordinate, because it cannot be
