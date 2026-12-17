@@ -8,9 +8,10 @@ the current state.
 ## Coordinates
 
 `component_coordinates` is the normalized projection of the Atrinik component
-manifest (`components.json` in `atrinik/mcp`). A coordinate is `(repository, component, stack)`, with a stable ID
-such as `default:server` or `classic:content`. Shared physical repositories can
-therefore appear in both views without pretending that the stacks are the same.
+manifest (`components.json` in `atrinik/mcp`). A coordinate is `(repository,
+component, stack)`, with a stable ID such as `default:server` or
+`classic:content`. Shared physical repositories can therefore appear in both
+views without pretending that the stacks are the same.
 
 The initial migration seeds the current default and Classic allowlist. Adding a
 repository or changing a stack is an explicit migration review, not a value
